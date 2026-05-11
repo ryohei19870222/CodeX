@@ -4,22 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#111827" />
-    <title>Threads削除チェッカー</title>
+    <title>脳筋AIゴリ 漫画LP（ドラフト）</title>
     <link rel="manifest" href="/static/manifest.json" />
     <link rel="stylesheet" href="/static/style.css" />
   </head>
   <body>
-    <main class="container">
-      <h1>Threads 投稿削除チェッカー</h1>
-      <p>スマホで投稿文を貼り付けるだけで、原因候補と対策を要約します。</p>
-      <textarea id="input" placeholder="削除された投稿文や通知文を貼り付け" rows="8"></textarea>
-      <button id="analyze">原因と対策を分析</button>
+    <header class="hero">
+      <p class="badge">Xアカウント情報を元にした構成案</p>
+      <h1>脳筋AIゴリ 漫画ランディングページ</h1>
+      <p class="lead">「AI×発信×実践」を、漫画形式で3分で理解できるLPに。</p>
+      <a id="x-link" class="cta" href="#" target="_blank" rel="noopener noreferrer">Xプロフィールを見る</a>
+    </header>
 
-      <section id="result" class="hidden">
-        <h2>要約</h2>
-        <p id="summary"></p>
-        <div id="causes"></div>
-        <p class="note" id="note"></p>
+    <main class="container">
+      <section class="panel account">
+        <h2>アカウント要約</h2>
+        <ul id="account-summary"></ul>
+        <p class="note">※ 一部は外部閲覧制限により仮置き。実データ差し替え前提。</p>
+      </section>
+
+      <section class="panel">
+        <h2>漫画で伝えるストーリー</h2>
+        <div id="comic"></div>
+      </section>
+
+      <section class="panel offer">
+        <h2>このLPで売るもの（例）</h2>
+        <ol>
+          <li>無料: AI活用チェックリスト</li>
+          <li>中価格: 実践テンプレート集</li>
+          <li>高単価: 個別コンサル/コミュニティ</li>
+        </ol>
       </section>
     </main>
     <script src="/static/app.js"></script>
